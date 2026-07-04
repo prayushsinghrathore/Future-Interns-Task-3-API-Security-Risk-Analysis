@@ -1,12 +1,14 @@
-# 🛡️ API Security Risk Analysis
-![Cyber Security](https://img.shields.io/badge/Cyber-Security-blue)
+# 🔐 API Security Risk Analysis
 
-![API Security](https://img.shields.io/badge/API-Security-red)
+![Cyber Security](https://img.shields.io/badge/Cyber-Security-blue?style=for-the-badge)
+![API Security](https://img.shields.io/badge/API-Security-red?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-API%20Testing-orange?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST-API-blueviolet?style=for-the-badge)
+![Risk Assessment](https://img.shields.io/badge/Risk-Assessment-success?style=for-the-badge)
+![Future Interns](https://img.shields.io/badge/Future-Interns-2026-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
-![Future Interns](https://img.shields.io/badge/Future-Interns-green)
-
-![Status](https://img.shields.io/badge/Status-Completed-success)
-
+Professional API Security Risk Analysis using Postman conducted as part of the Future Interns Cyber Security Internship.
 ## 📌 Overview
 
 This project presents a security assessment of the ReqRes REST API using Postman. The assessment focuses on authentication, endpoint behavior, error handling, public data exposure, and security best practices.
